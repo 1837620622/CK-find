@@ -1,0 +1,3437 @@
+{
+  "code": "012922",
+  "name": "易方达全球成长精选",
+  "id": "fund_012922",
+  "fundType": "QDII-混合偏股",
+  "managerCompany": "易方达基金",
+  "closeEstimatedNav": 4.3511,
+  "nav": 4.3511,
+  "lastUpdated": "2026-07-09T12:41:54Z",
+  "holdings": [
+    {
+      "stockName": "台积电",
+      "stockCode": "TSM",
+      "symbol": "TSM",
+      "weight": 8.88,
+      "closePrice": 436.98,
+      "lastUpdated": "2026-07-09T12:41:52.558000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.02,
+          "rawChangePercent": 1.02,
+          "source": "close",
+          "price": 436.59,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.1099,
+          "rawChangePercent": 2.109936381527744,
+          "source": "pre_market",
+          "price": 446.2,
+          "asOf": "2026-07-09T12:41:52.558000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.1099,
+          "rawChangePercent": 2.109936381527744,
+          "source": "pre_market",
+          "price": 446.2,
+          "asOf": "2026-07-09T12:41:52.558000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Lumentum",
+      "stockCode": "LITE",
+      "symbol": "LITE",
+      "weight": 8.68,
+      "closePrice": 707.1,
+      "lastUpdated": "2026-07-09T12:41:52.267000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.17,
+          "rawChangePercent": 1.17,
+          "source": "close",
+          "price": 707.13,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.7377,
+          "rawChangePercent": 4.737660868335447,
+          "source": "pre_market",
+          "price": 740.6,
+          "asOf": "2026-07-09T12:41:52.267000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.7377,
+          "rawChangePercent": 4.737660868335447,
+          "source": "pre_market",
+          "price": 740.6,
+          "asOf": "2026-07-09T12:41:52.267000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "新易盛",
+      "stockCode": "300502",
+      "symbol": "300502.SZ",
+      "weight": 6.02,
+      "closePrice": 545.5,
+      "lastUpdated": "2026-07-09T07:34:06Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.1451,
+          "rawChangePercent": 0.1451,
+          "source": "close",
+          "price": 510.84,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 6.78,
+          "rawChangePercent": 6.78,
+          "source": "close",
+          "price": 545.5,
+          "asOf": "2026-07-09T07:34:06Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 6.78,
+          "rawChangePercent": 6.78,
+          "source": "close",
+          "price": 545.5,
+          "asOf": "2026-07-09T07:34:06Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中际旭创",
+      "stockCode": "300308",
+      "symbol": "300308.SZ",
+      "weight": 4.67,
+      "closePrice": 1194.9,
+      "lastUpdated": "2026-07-09T07:34:48Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.5749,
+          "rawChangePercent": 0.5749,
+          "source": "close",
+          "price": 1128.35,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.9,
+          "rawChangePercent": 5.9,
+          "source": "close",
+          "price": 1194.9,
+          "asOf": "2026-07-09T07:34:48Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.9,
+          "rawChangePercent": 5.9,
+          "source": "close",
+          "price": 1194.9,
+          "asOf": "2026-07-09T07:34:48Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "AXT",
+      "stockCode": "AXTI",
+      "symbol": "AXTI",
+      "weight": 4.67,
+      "closePrice": 60.12,
+      "lastUpdated": "2026-07-09T12:41:48.858000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.39,
+          "rawChangePercent": 3.39,
+          "source": "close",
+          "price": 60.12,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 9.6141,
+          "rawChangePercent": 9.61410512308718,
+          "source": "pre_market",
+          "price": 65.9,
+          "asOf": "2026-07-09T12:41:48.858000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 9.6141,
+          "rawChangePercent": 9.61410512308718,
+          "source": "pre_market",
+          "price": 65.9,
+          "asOf": "2026-07-09T12:41:48.858000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "康宁",
+      "stockCode": "GLW",
+      "symbol": "GLW",
+      "weight": 4.67,
+      "closePrice": 184.03,
+      "lastUpdated": "2026-07-09T12:41:50.930000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.73,
+          "rawChangePercent": -0.73,
+          "source": "close",
+          "price": 184.02,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 7.1194,
+          "rawChangePercent": 7.119382709340871,
+          "source": "pre_market",
+          "price": 197.1318,
+          "asOf": "2026-07-09T12:41:50.930000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 7.1194,
+          "rawChangePercent": 7.119382709340871,
+          "source": "pre_market",
+          "price": 197.1318,
+          "asOf": "2026-07-09T12:41:50.930000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "源杰科技",
+      "stockCode": "688498",
+      "symbol": "688498.SH",
+      "weight": 4.49,
+      "closePrice": 1746.01,
+      "lastUpdated": "2026-07-09T08:11:41Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -5.7165,
+          "rawChangePercent": -5.7165,
+          "source": "close",
+          "price": 1617.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 7.98,
+          "rawChangePercent": 7.98,
+          "source": "close",
+          "price": 1746.01,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 7.98,
+          "rawChangePercent": 7.98,
+          "source": "close",
+          "price": 1746.01,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Tower半导体",
+      "stockCode": "TSEM",
+      "symbol": "TSEM",
+      "weight": 3.72,
+      "closePrice": 216.7,
+      "lastUpdated": "2026-07-09T12:39:58.873000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 2.25,
+          "rawChangePercent": 2.25,
+          "source": "close",
+          "price": 216.7,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.3872,
+          "rawChangePercent": 3.387171204430084,
+          "source": "pre_market",
+          "price": 224.04,
+          "asOf": "2026-07-09T12:39:58.873000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.3872,
+          "rawChangePercent": 3.387171204430084,
+          "source": "pre_market",
+          "price": 224.04,
+          "asOf": "2026-07-09T12:39:58.873000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "谷歌-A",
+      "stockCode": "GOOGL",
+      "symbol": "GOOGL",
+      "weight": 3.36,
+      "closePrice": 361.92,
+      "lastUpdated": "2026-07-09T12:41:48.976000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.39,
+          "rawChangePercent": -1.39,
+          "source": "close",
+          "price": 361.63,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.2489,
+          "rawChangePercent": -1.248894783377552,
+          "source": "pre_market",
+          "price": 357.4,
+          "asOf": "2026-07-09T12:41:48.976000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.2489,
+          "rawChangePercent": -1.248894783377552,
+          "source": "pre_market",
+          "price": 357.4,
+          "asOf": "2026-07-09T12:41:48.976000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "东山精密",
+      "stockCode": "002384",
+      "symbol": "002384.SZ",
+      "weight": 2.67,
+      "closePrice": 261.32,
+      "lastUpdated": "2026-07-09T07:34:03Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.2913,
+          "rawChangePercent": 0.2913,
+          "source": "close",
+          "price": 237.56,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 261.32,
+          "asOf": "2026-07-09T07:34:03Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 261.32,
+          "asOf": "2026-07-09T07:34:03Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "腾讯控股",
+      "stockCode": "00700",
+      "symbol": "00700.HK",
+      "weight": 2.45,
+      "closePrice": 469.6,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.8161,
+          "rawChangePercent": 3.8161,
+          "source": "close",
+          "price": 478.79999,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.92,
+          "rawChangePercent": -1.92,
+          "source": "close",
+          "price": 469.6,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.92,
+          "rawChangePercent": -1.92,
+          "source": "close",
+          "price": 469.6,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "特斯拉",
+      "stockCode": "TSLA",
+      "symbol": "TSLA",
+      "weight": 1.86,
+      "closePrice": 394.06,
+      "lastUpdated": "2026-07-09T12:41:51.702000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.19,
+          "rawChangePercent": -2.19,
+          "source": "close",
+          "price": 393.92,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.1624,
+          "rawChangePercent": 0.16241181545957328,
+          "source": "pre_market",
+          "price": 394.7,
+          "asOf": "2026-07-09T12:41:51.702000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.1624,
+          "rawChangePercent": 0.16241181545957328,
+          "source": "pre_market",
+          "price": 394.7,
+          "asOf": "2026-07-09T12:41:51.702000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "闪迪",
+      "stockCode": "SNDK",
+      "symbol": "SNDK",
+      "weight": 1.69,
+      "closePrice": 1727.18,
+      "lastUpdated": "2026-07-09T12:41:52.761000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 6.7676,
+          "rawChangePercent": 6.767633059281697,
+          "source": "close",
+          "price": 1727.18,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.9531,
+          "rawChangePercent": 5.953056427239778,
+          "source": "pre_market",
+          "price": 1830.0,
+          "asOf": "2026-07-09T12:41:52.761000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.9531,
+          "rawChangePercent": 5.953056427239778,
+          "source": "pre_market",
+          "price": 1830.0,
+          "asOf": "2026-07-09T12:41:52.761000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "英伟达",
+      "stockCode": "NVDA",
+      "symbol": "NVDA",
+      "weight": 1.68,
+      "closePrice": 204.12,
+      "lastUpdated": "2026-07-09T12:41:52.892000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.651,
+          "rawChangePercent": 3.651043518001318,
+          "source": "close",
+          "price": 204.12,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.9455,
+          "rawChangePercent": 0.9455222418185416,
+          "source": "pre_market",
+          "price": 206.05,
+          "asOf": "2026-07-09T12:41:52.892000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.9455,
+          "rawChangePercent": 0.9455222418185416,
+          "source": "pre_market",
+          "price": 206.05,
+          "asOf": "2026-07-09T12:41:52.892000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "深南电路",
+      "stockCode": "002916",
+      "symbol": "002916.SZ",
+      "weight": 1.58,
+      "closePrice": 442.56,
+      "lastUpdated": "2026-07-09T07:34:51Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.3708,
+          "rawChangePercent": -2.3708,
+          "source": "close",
+          "price": 402.33,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 442.56,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 442.56,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Ciena",
+      "stockCode": "CIEN",
+      "symbol": "CIEN",
+      "weight": 1.55,
+      "closePrice": 440.97,
+      "lastUpdated": "2026-07-09T12:37:47.491000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 5.27,
+          "rawChangePercent": 5.27,
+          "source": "close",
+          "price": 440.97,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.7049,
+          "rawChangePercent": 3.704877882849167,
+          "source": "pre_market",
+          "price": 457.3074,
+          "asOf": "2026-07-09T12:37:47.491000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.7049,
+          "rawChangePercent": 3.704877882849167,
+          "source": "pre_market",
+          "price": 457.3074,
+          "asOf": "2026-07-09T12:37:47.491000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "宁德时代",
+      "stockCode": "300750",
+      "symbol": "300750.SZ",
+      "weight": 1.53,
+      "closePrice": 375.5,
+      "lastUpdated": "2026-07-09T07:34:24Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.0846,
+          "rawChangePercent": -3.0846,
+          "source": "close",
+          "price": 361.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.02,
+          "rawChangePercent": 4.02,
+          "source": "close",
+          "price": 375.5,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.02,
+          "rawChangePercent": 4.02,
+          "source": "close",
+          "price": 375.5,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "寒武纪",
+      "stockCode": "688256",
+      "symbol": "688256.SH",
+      "weight": 1.47,
+      "closePrice": 1535.01,
+      "lastUpdated": "2026-07-09T08:11:34Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.8408,
+          "rawChangePercent": 1.8408,
+          "source": "close",
+          "price": 1413.55,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 8.59,
+          "rawChangePercent": 8.59,
+          "source": "close",
+          "price": 1535.01,
+          "asOf": "2026-07-09T08:11:34Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 8.59,
+          "rawChangePercent": 8.59,
+          "source": "close",
+          "price": 1535.01,
+          "asOf": "2026-07-09T08:11:34Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "阿里巴巴",
+      "stockCode": "09988",
+      "symbol": "09988.HK",
+      "weight": 1.36,
+      "closePrice": 108.0,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 12.2129,
+          "rawChangePercent": 12.2129,
+          "source": "close",
+          "price": 107.5,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.47,
+          "rawChangePercent": 0.47,
+          "source": "close",
+          "price": 108.0,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.47,
+          "rawChangePercent": 0.47,
+          "source": "close",
+          "price": 108.0,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "立讯精密",
+      "stockCode": "002475",
+      "symbol": "002475.SZ",
+      "weight": 1.16,
+      "closePrice": 64.46,
+      "lastUpdated": "2026-07-09T07:34:12Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.28,
+          "rawChangePercent": -1.28,
+          "source": "close",
+          "price": 62.47,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.19,
+          "rawChangePercent": 3.19,
+          "source": "close",
+          "price": 64.46,
+          "asOf": "2026-07-09T07:34:12Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.19,
+          "rawChangePercent": 3.19,
+          "source": "close",
+          "price": 64.46,
+          "asOf": "2026-07-09T07:34:12Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "华泰证券",
+      "stockCode": "601688",
+      "symbol": "601688.SH",
+      "weight": 0.97,
+      "closePrice": 20.39,
+      "lastUpdated": "2026-07-09T08:11:46Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.9554,
+          "rawChangePercent": -2.9554,
+          "source": "close",
+          "price": 20.03,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.8,
+          "rawChangePercent": 1.8,
+          "source": "close",
+          "price": 20.39,
+          "asOf": "2026-07-09T08:11:46Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.8,
+          "rawChangePercent": 1.8,
+          "source": "close",
+          "price": 20.39,
+          "asOf": "2026-07-09T08:11:46Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "工业富联",
+      "stockCode": "601138",
+      "symbol": "601138.SH",
+      "weight": 0.82,
+      "closePrice": 69.53,
+      "lastUpdated": "2026-07-09T08:11:52Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.4964,
+          "rawChangePercent": 3.4964,
+          "source": "close",
+          "price": 66.01,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.33,
+          "rawChangePercent": 5.33,
+          "source": "close",
+          "price": 69.53,
+          "asOf": "2026-07-09T08:11:52Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.33,
+          "rawChangePercent": 5.33,
+          "source": "close",
+          "price": 69.53,
+          "asOf": "2026-07-09T08:11:52Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "生益科技",
+      "stockCode": "600183",
+      "symbol": "600183.SH",
+      "weight": 0.79,
+      "closePrice": 157.4,
+      "lastUpdated": "2026-07-09T08:11:49Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.5219,
+          "rawChangePercent": -3.5219,
+          "source": "close",
+          "price": 145.46,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 8.21,
+          "rawChangePercent": 8.21,
+          "source": "close",
+          "price": 157.4,
+          "asOf": "2026-07-09T08:11:49Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 8.21,
+          "rawChangePercent": 8.21,
+          "source": "close",
+          "price": 157.4,
+          "asOf": "2026-07-09T08:11:49Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "景旺电子",
+      "stockCode": "603228",
+      "symbol": "603228.SH",
+      "weight": 0.75,
+      "closePrice": 68.25,
+      "lastUpdated": "2026-07-09T08:11:56Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.8598,
+          "rawChangePercent": -2.8598,
+          "source": "close",
+          "price": 62.5,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 9.2,
+          "rawChangePercent": 9.2,
+          "source": "close",
+          "price": 68.25,
+          "asOf": "2026-07-09T08:11:56Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 9.2,
+          "rawChangePercent": 9.2,
+          "source": "close",
+          "price": 68.25,
+          "asOf": "2026-07-09T08:11:56Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "微软",
+      "stockCode": "MSFT",
+      "symbol": "MSFT",
+      "weight": 0.56,
+      "closePrice": 383.34,
+      "lastUpdated": "2026-07-09T12:41:50.563000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.41,
+          "rawChangePercent": -1.41,
+          "source": "close",
+          "price": 383.05,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.9017,
+          "rawChangePercent": -1.9017060572859457,
+          "source": "pre_market",
+          "price": 376.05,
+          "asOf": "2026-07-09T12:41:50.563000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.9017,
+          "rawChangePercent": -1.9017060572859457,
+          "source": "pre_market",
+          "price": 376.05,
+          "asOf": "2026-07-09T12:41:50.563000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "科磊",
+      "stockCode": "KLAC",
+      "symbol": "KLAC",
+      "weight": 0.56,
+      "closePrice": 221.18,
+      "lastUpdated": "2026-07-09T12:41:49.078000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 2.18,
+          "rawChangePercent": 2.18,
+          "source": "close",
+          "price": 221.18,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 6.3568,
+          "rawChangePercent": 6.3568134551044375,
+          "source": "pre_market",
+          "price": 235.24,
+          "asOf": "2026-07-09T12:41:49.078000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 6.3568,
+          "rawChangePercent": 6.3568134551044375,
+          "source": "pre_market",
+          "price": 235.24,
+          "asOf": "2026-07-09T12:41:49.078000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "水晶光电",
+      "stockCode": "002273",
+      "symbol": "002273.SZ",
+      "weight": 0.5,
+      "closePrice": 32.88,
+      "lastUpdated": "2026-07-09T07:34:24Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -6.2335,
+          "rawChangePercent": -6.2335,
+          "source": "close",
+          "price": 32.04,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.62,
+          "rawChangePercent": 2.62,
+          "source": "close",
+          "price": 32.88,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.62,
+          "rawChangePercent": 2.62,
+          "source": "close",
+          "price": 32.88,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "长川科技",
+      "stockCode": "300604",
+      "symbol": "300604.SZ",
+      "weight": 0.49,
+      "closePrice": 374.0,
+      "lastUpdated": "2026-07-09T07:34:03Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 4.2355,
+          "rawChangePercent": 4.2355,
+          "source": "close",
+          "price": 317.22,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 17.9,
+          "rawChangePercent": 17.9,
+          "source": "close",
+          "price": 374.0,
+          "asOf": "2026-07-09T07:34:03Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 17.9,
+          "rawChangePercent": 17.9,
+          "source": "close",
+          "price": 374.0,
+          "asOf": "2026-07-09T07:34:03Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "京仪装备",
+      "stockCode": "688652",
+      "symbol": "688652.SH",
+      "weight": 0.44,
+      "closePrice": 230.55,
+      "lastUpdated": "2026-07-09T08:12:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.7169,
+          "rawChangePercent": 3.7169,
+          "source": "close",
+          "price": 223.51,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.15,
+          "rawChangePercent": 3.15,
+          "source": "close",
+          "price": 230.55,
+          "asOf": "2026-07-09T08:12:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.15,
+          "rawChangePercent": 3.15,
+          "source": "close",
+          "price": 230.55,
+          "asOf": "2026-07-09T08:12:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Meta",
+      "stockCode": "META",
+      "symbol": "META",
+      "weight": 0.43,
+      "closePrice": 603.12,
+      "lastUpdated": "2026-07-09T12:41:52.783000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.02,
+          "rawChangePercent": -2.02,
+          "source": "close",
+          "price": 603.03,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -3.2059,
+          "rawChangePercent": -3.2059457487730425,
+          "source": "pre_market",
+          "price": 583.7843,
+          "asOf": "2026-07-09T12:41:52.783000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -3.2059,
+          "rawChangePercent": -3.2059457487730425,
+          "source": "pre_market",
+          "price": 583.7843,
+          "asOf": "2026-07-09T12:41:52.783000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "璞泰来",
+      "stockCode": "603659",
+      "symbol": "603659.SH",
+      "weight": 0.41,
+      "closePrice": 25.46,
+      "lastUpdated": "2026-07-09T08:11:42Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.8293,
+          "rawChangePercent": -3.8293,
+          "source": "close",
+          "price": 26.37,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -3.45,
+          "rawChangePercent": -3.45,
+          "source": "close",
+          "price": 25.46,
+          "asOf": "2026-07-09T08:11:42Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -3.45,
+          "rawChangePercent": -3.45,
+          "source": "close",
+          "price": 25.46,
+          "asOf": "2026-07-09T08:11:42Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "北方华创",
+      "stockCode": "002371",
+      "symbol": "002371.SZ",
+      "weight": 0.39,
+      "closePrice": 878.43,
+      "lastUpdated": "2026-07-09T07:34:30Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.5047,
+          "rawChangePercent": -0.5047,
+          "source": "close",
+          "price": 802.32,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 9.49,
+          "rawChangePercent": 9.49,
+          "source": "close",
+          "price": 878.43,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 9.49,
+          "rawChangePercent": 9.49,
+          "source": "close",
+          "price": 878.43,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中国有色矿业",
+      "stockCode": "01258",
+      "symbol": "01258.HK",
+      "weight": 0.36,
+      "closePrice": 11.86,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.7506,
+          "rawChangePercent": -0.7506,
+          "source": "close",
+          "price": 11.9,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.34,
+          "rawChangePercent": -0.34,
+          "source": "close",
+          "price": 11.86,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.34,
+          "rawChangePercent": -0.34,
+          "source": "close",
+          "price": 11.86,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "骏高控股",
+      "stockCode": "08035",
+      "symbol": "08035.HK",
+      "weight": 0.36,
+      "closePrice": 0.05,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.0,
+          "rawChangePercent": 0.0,
+          "source": "close",
+          "price": 0.058,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -13.79,
+          "rawChangePercent": -13.79,
+          "source": "close",
+          "price": 0.05,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -13.79,
+          "rawChangePercent": -13.79,
+          "source": "close",
+          "price": 0.05,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "兴业证券",
+      "stockCode": "601377",
+      "symbol": "601377.SH",
+      "weight": 0.35,
+      "closePrice": 6.13,
+      "lastUpdated": "2026-07-09T08:11:39Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.9836,
+          "rawChangePercent": -0.9836,
+          "source": "close",
+          "price": 6.04,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.49,
+          "rawChangePercent": 1.49,
+          "source": "close",
+          "price": 6.13,
+          "asOf": "2026-07-09T08:11:39Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.49,
+          "rawChangePercent": 1.49,
+          "source": "close",
+          "price": 6.13,
+          "asOf": "2026-07-09T08:11:39Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Fabrinet",
+      "stockCode": "FN",
+      "symbol": "FN",
+      "weight": 0.33,
+      "closePrice": 480.07,
+      "lastUpdated": "2026-07-09T12:40:45.422000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 2.47,
+          "rawChangePercent": 2.47,
+          "source": "close",
+          "price": 480.69,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.7349,
+          "rawChangePercent": 3.734871997833644,
+          "source": "pre_market",
+          "price": 498.0,
+          "asOf": "2026-07-09T12:40:45.422000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.7349,
+          "rawChangePercent": 3.734871997833644,
+          "source": "pre_market",
+          "price": 498.0,
+          "asOf": "2026-07-09T12:40:45.422000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "长飞光纤光缆",
+      "stockCode": "06869",
+      "symbol": "06869.HK",
+      "weight": 0.3,
+      "closePrice": 160.2,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.9823,
+          "rawChangePercent": -3.9823,
+          "source": "close",
+          "price": 151.89999,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.46,
+          "rawChangePercent": 5.46,
+          "source": "close",
+          "price": 160.2,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.46,
+          "rawChangePercent": 5.46,
+          "source": "close",
+          "price": 160.2,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "拉姆研究",
+      "stockCode": "LRCX",
+      "symbol": "LRCX",
+      "weight": 0.29,
+      "closePrice": 333.15,
+      "lastUpdated": "2026-07-09T12:41:47.944000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 2.15,
+          "rawChangePercent": 2.15,
+          "source": "close",
+          "price": 333.15,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 6.5586,
+          "rawChangePercent": 6.558607233978697,
+          "source": "pre_market",
+          "price": 355.0,
+          "asOf": "2026-07-09T12:41:47.944000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 6.5586,
+          "rawChangePercent": 6.558607233978697,
+          "source": "pre_market",
+          "price": 355.0,
+          "asOf": "2026-07-09T12:41:47.944000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "盛屯矿业",
+      "stockCode": "600711",
+      "symbol": "600711.SH",
+      "weight": 0.29,
+      "closePrice": 10.48,
+      "lastUpdated": "2026-07-09T08:11:36Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.653,
+          "rawChangePercent": -3.653,
+          "source": "close",
+          "price": 10.55,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.66,
+          "rawChangePercent": -0.66,
+          "source": "close",
+          "price": 10.48,
+          "asOf": "2026-07-09T08:11:36Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.66,
+          "rawChangePercent": -0.66,
+          "source": "close",
+          "price": 10.48,
+          "asOf": "2026-07-09T08:11:36Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Cloudflare -A",
+      "stockCode": "NET",
+      "symbol": "NET",
+      "weight": 0.26,
+      "closePrice": 273.4,
+      "lastUpdated": "2026-07-08T20:00:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.7,
+          "rawChangePercent": 1.7,
+          "source": "close",
+          "price": 273.4,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.77,
+          "rawChangePercent": -1.77,
+          "source": "pre_market",
+          "price": 268.56,
+          "asOf": "2026-07-09T12:37:29Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.77,
+          "rawChangePercent": -1.77,
+          "source": "pre_market",
+          "price": 268.56,
+          "asOf": "2026-07-09T12:37:29Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "鼎泰高科",
+      "stockCode": "301377",
+      "symbol": "301377.SZ",
+      "weight": 0.25,
+      "closePrice": 484.08,
+      "lastUpdated": "2026-07-09T07:34:30Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.2339,
+          "rawChangePercent": -3.2339,
+          "source": "close",
+          "price": 473.08,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.33,
+          "rawChangePercent": 2.33,
+          "source": "close",
+          "price": 484.08,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.33,
+          "rawChangePercent": 2.33,
+          "source": "close",
+          "price": 484.08,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "斯菱智驱",
+      "stockCode": "301550",
+      "symbol": "301550.SZ",
+      "weight": 0.2,
+      "closePrice": 86.8,
+      "lastUpdated": "2026-07-09T07:34:33Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -12.7998,
+          "rawChangePercent": -12.7998,
+          "source": "close",
+          "price": 89.45,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.96,
+          "rawChangePercent": -2.96,
+          "source": "close",
+          "price": 86.8,
+          "asOf": "2026-07-09T07:34:33Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.96,
+          "rawChangePercent": -2.96,
+          "source": "close",
+          "price": 86.8,
+          "asOf": "2026-07-09T07:34:33Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Robinhood",
+      "stockCode": "HOOD",
+      "symbol": "HOOD",
+      "weight": 0.19,
+      "closePrice": 113.53,
+      "lastUpdated": "2026-07-09T12:41:43.881000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.56,
+          "rawChangePercent": 0.56,
+          "source": "close",
+          "price": 113.53,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.044,
+          "rawChangePercent": -0.044041222584334516,
+          "source": "pre_market",
+          "price": 113.48,
+          "asOf": "2026-07-09T12:41:43.881000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.044,
+          "rawChangePercent": -0.044041222584334516,
+          "source": "pre_market",
+          "price": 113.48,
+          "asOf": "2026-07-09T12:41:43.881000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中国移动",
+      "stockCode": "600941",
+      "symbol": "600941.SH",
+      "weight": 0.19,
+      "closePrice": 88.71,
+      "lastUpdated": "2026-07-09T08:11:55Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.7304,
+          "rawChangePercent": 1.7304,
+          "source": "close",
+          "price": 89.95,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.38,
+          "rawChangePercent": -1.38,
+          "source": "close",
+          "price": 88.71,
+          "asOf": "2026-07-09T08:11:55Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.38,
+          "rawChangePercent": -1.38,
+          "source": "close",
+          "price": 88.71,
+          "asOf": "2026-07-09T08:11:55Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "恒立液压",
+      "stockCode": "601100",
+      "symbol": "601100.SH",
+      "weight": 0.19,
+      "closePrice": 107.7,
+      "lastUpdated": "2026-07-09T08:11:41Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -6.3487,
+          "rawChangePercent": -6.3487,
+          "source": "close",
+          "price": 108.57,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.8,
+          "rawChangePercent": -0.8,
+          "source": "close",
+          "price": 107.7,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.8,
+          "rawChangePercent": -0.8,
+          "source": "close",
+          "price": 107.7,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "恩捷股份",
+      "stockCode": "002812",
+      "symbol": "002812.SZ",
+      "weight": 0.19,
+      "closePrice": 59.33,
+      "lastUpdated": "2026-07-09T07:34:33Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -9.997,
+          "rawChangePercent": -9.997,
+          "source": "close",
+          "price": 60.95,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.66,
+          "rawChangePercent": -2.66,
+          "source": "close",
+          "price": 59.33,
+          "asOf": "2026-07-09T07:34:33Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.66,
+          "rawChangePercent": -2.66,
+          "source": "close",
+          "price": 59.33,
+          "asOf": "2026-07-09T07:34:33Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "南芯科技",
+      "stockCode": "688484",
+      "symbol": "688484.SH",
+      "weight": 0.18,
+      "closePrice": 47.36,
+      "lastUpdated": "2026-07-09T08:11:51Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.0062,
+          "rawChangePercent": 3.0062,
+          "source": "close",
+          "price": 46.6,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.63,
+          "rawChangePercent": 1.63,
+          "source": "close",
+          "price": 47.36,
+          "asOf": "2026-07-09T08:11:51Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.63,
+          "rawChangePercent": 1.63,
+          "source": "close",
+          "price": 47.36,
+          "asOf": "2026-07-09T08:11:51Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "建滔集团",
+      "stockCode": "00148",
+      "symbol": "00148.HK",
+      "weight": 0.17,
+      "closePrice": 77.5,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -12.234,
+          "rawChangePercent": -12.234,
+          "source": "close",
+          "price": 74.25,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.38,
+          "rawChangePercent": 4.38,
+          "source": "close",
+          "price": 77.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.38,
+          "rawChangePercent": 4.38,
+          "source": "close",
+          "price": 77.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "藤仓",
+      "stockCode": "5803",
+      "symbol": "5803.JP",
+      "weight": 0.16,
+      "closePrice": 4938.0,
+      "lastUpdated": "2026-07-09T06:30:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -4.89,
+          "rawChangePercent": -4.89,
+          "source": "close",
+          "price": 4824.0,
+          "asOf": "2026-07-08T06:30:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.36,
+          "rawChangePercent": 2.36,
+          "source": "close",
+          "price": 4938.0,
+          "asOf": "2026-07-09T06:30:00Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.36,
+          "rawChangePercent": 2.36,
+          "source": "close",
+          "price": 4938.0,
+          "asOf": "2026-07-09T06:30:00Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "香港交易所",
+      "stockCode": "00388",
+      "symbol": "00388.HK",
+      "weight": 0.16,
+      "closePrice": 380.4,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.3305,
+          "rawChangePercent": 1.3305,
+          "source": "close",
+          "price": 380.79999,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.11,
+          "rawChangePercent": -0.11,
+          "source": "close",
+          "price": 380.4,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.11,
+          "rawChangePercent": -0.11,
+          "source": "close",
+          "price": 380.4,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "乐舒适",
+      "stockCode": "02698",
+      "symbol": "02698.HK",
+      "weight": 0.14,
+      "closePrice": 26.5,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.0249,
+          "rawChangePercent": -1.0249,
+          "source": "close",
+          "price": 27.04,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.0,
+          "rawChangePercent": -2.0,
+          "source": "close",
+          "price": 26.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.0,
+          "rawChangePercent": -2.0,
+          "source": "close",
+          "price": 26.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "阳光电源",
+      "stockCode": "300274",
+      "symbol": "300274.SZ",
+      "weight": 0.12,
+      "closePrice": 124.01,
+      "lastUpdated": "2026-07-09T07:34:51Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.3838,
+          "rawChangePercent": -2.3838,
+          "source": "close",
+          "price": 124.49,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.39,
+          "rawChangePercent": -0.39,
+          "source": "close",
+          "price": 124.01,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.39,
+          "rawChangePercent": -0.39,
+          "source": "close",
+          "price": 124.01,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中国平安",
+      "stockCode": "601318",
+      "symbol": "601318.SH",
+      "weight": 0.12,
+      "closePrice": 49.49,
+      "lastUpdated": "2026-07-09T08:11:36Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.5072,
+          "rawChangePercent": 0.5072,
+          "source": "close",
+          "price": 49.54,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.1,
+          "rawChangePercent": -0.1,
+          "source": "close",
+          "price": 49.49,
+          "asOf": "2026-07-09T08:11:36Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.1,
+          "rawChangePercent": -0.1,
+          "source": "close",
+          "price": 49.49,
+          "asOf": "2026-07-09T08:11:36Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "长飞光纤",
+      "stockCode": "601869",
+      "symbol": "601869.SH",
+      "weight": 0.11,
+      "closePrice": 441.26,
+      "lastUpdated": "2026-07-09T08:11:54Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -4.4645,
+          "rawChangePercent": -4.4645,
+          "source": "close",
+          "price": 410.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 7.62,
+          "rawChangePercent": 7.62,
+          "source": "close",
+          "price": 441.26,
+          "asOf": "2026-07-09T08:11:54Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 7.62,
+          "rawChangePercent": 7.62,
+          "source": "close",
+          "price": 441.26,
+          "asOf": "2026-07-09T08:11:54Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "数据狗",
+      "stockCode": "DDOG",
+      "symbol": "DDOG",
+      "weight": 0.11,
+      "closePrice": 261.09,
+      "lastUpdated": "2026-07-09T12:41:36.169000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.67,
+          "rawChangePercent": 1.67,
+          "source": "close",
+          "price": 261.09,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.3249,
+          "rawChangePercent": -2.324868819181114,
+          "source": "pre_market",
+          "price": 255.02,
+          "asOf": "2026-07-09T12:41:36.169000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.3249,
+          "rawChangePercent": -2.324868819181114,
+          "source": "pre_market",
+          "price": 255.02,
+          "asOf": "2026-07-09T12:41:36.169000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "恒铭达",
+      "stockCode": "002947",
+      "symbol": "002947.SZ",
+      "weight": 0.11,
+      "closePrice": 74.28,
+      "lastUpdated": "2026-07-09T07:34:24Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.277,
+          "rawChangePercent": -0.277,
+          "source": "close",
+          "price": 72.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.17,
+          "rawChangePercent": 3.17,
+          "source": "close",
+          "price": 74.28,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.17,
+          "rawChangePercent": 3.17,
+          "source": "close",
+          "price": 74.28,
+          "asOf": "2026-07-09T07:34:24Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "华峰化学",
+      "stockCode": "002064",
+      "symbol": "002064.SZ",
+      "weight": 0.11,
+      "closePrice": 10.2,
+      "lastUpdated": "2026-07-09T07:34:30Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -6.1751,
+          "rawChangePercent": -6.1751,
+          "source": "close",
+          "price": 10.18,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.2,
+          "rawChangePercent": 0.2,
+          "source": "close",
+          "price": 10.2,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.2,
+          "rawChangePercent": 0.2,
+          "source": "close",
+          "price": 10.2,
+          "asOf": "2026-07-09T07:34:30Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "东岳集团",
+      "stockCode": "00189",
+      "symbol": "00189.HK",
+      "weight": 0.11,
+      "closePrice": 15.13,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.0397,
+          "rawChangePercent": -3.0397,
+          "source": "close",
+          "price": 15.63,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -3.2,
+          "rawChangePercent": -3.2,
+          "source": "close",
+          "price": 15.13,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -3.2,
+          "rawChangePercent": -3.2,
+          "source": "close",
+          "price": 15.13,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "世运电路",
+      "stockCode": "603920",
+      "symbol": "603920.SH",
+      "weight": 0.11,
+      "closePrice": 42.98,
+      "lastUpdated": "2026-07-09T08:11:54Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -4.5247,
+          "rawChangePercent": -4.5247,
+          "source": "close",
+          "price": 39.67,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 8.34,
+          "rawChangePercent": 8.34,
+          "source": "close",
+          "price": 42.98,
+          "asOf": "2026-07-09T08:11:54Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 8.34,
+          "rawChangePercent": 8.34,
+          "source": "close",
+          "price": 42.98,
+          "asOf": "2026-07-09T08:11:54Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "杰克科技",
+      "stockCode": "603337",
+      "symbol": "603337.SH",
+      "weight": 0.1,
+      "closePrice": 37.05,
+      "lastUpdated": "2026-07-09T08:11:38Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -4.4807,
+          "rawChangePercent": -4.4807,
+          "source": "close",
+          "price": 37.52,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.25,
+          "rawChangePercent": -1.25,
+          "source": "close",
+          "price": 37.05,
+          "asOf": "2026-07-09T08:11:38Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.25,
+          "rawChangePercent": -1.25,
+          "source": "close",
+          "price": 37.05,
+          "asOf": "2026-07-09T08:11:38Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "巨人网络",
+      "stockCode": "002558",
+      "symbol": "002558.SZ",
+      "weight": 0.1,
+      "closePrice": 28.32,
+      "lastUpdated": "2026-07-09T07:34:09Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.747,
+          "rawChangePercent": -3.747,
+          "source": "close",
+          "price": 28.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.14,
+          "rawChangePercent": 1.14,
+          "source": "close",
+          "price": 28.32,
+          "asOf": "2026-07-09T07:34:09Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.14,
+          "rawChangePercent": 1.14,
+          "source": "close",
+          "price": 28.32,
+          "asOf": "2026-07-09T07:34:09Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "亨通光电",
+      "stockCode": "600487",
+      "symbol": "600487.SH",
+      "weight": 0.1,
+      "closePrice": 80.06,
+      "lastUpdated": "2026-07-09T08:11:57Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -4.8584,
+          "rawChangePercent": -4.8584,
+          "source": "close",
+          "price": 76.96,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.03,
+          "rawChangePercent": 4.03,
+          "source": "close",
+          "price": 80.06,
+          "asOf": "2026-07-09T08:11:57Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.03,
+          "rawChangePercent": 4.03,
+          "source": "close",
+          "price": 80.06,
+          "asOf": "2026-07-09T08:11:57Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中国中免",
+      "stockCode": "601888",
+      "symbol": "601888.SH",
+      "weight": 0.1,
+      "closePrice": 50.99,
+      "lastUpdated": "2026-07-09T08:11:43Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.0987,
+          "rawChangePercent": 1.0987,
+          "source": "close",
+          "price": 51.53,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.05,
+          "rawChangePercent": -1.05,
+          "source": "close",
+          "price": 50.99,
+          "asOf": "2026-07-09T08:11:43Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.05,
+          "rawChangePercent": -1.05,
+          "source": "close",
+          "price": 50.99,
+          "asOf": "2026-07-09T08:11:43Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "甲骨文",
+      "stockCode": "ORCL",
+      "symbol": "ORCL",
+      "weight": 0.1,
+      "closePrice": 140.49,
+      "lastUpdated": "2026-07-09T12:41:48.895000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.78,
+          "rawChangePercent": -0.78,
+          "source": "close",
+          "price": 140.545,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.6833,
+          "rawChangePercent": 0.6833226564168182,
+          "source": "pre_market",
+          "price": 141.45,
+          "asOf": "2026-07-09T12:41:48.895000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.6833,
+          "rawChangePercent": 0.6833226564168182,
+          "source": "pre_market",
+          "price": 141.45,
+          "asOf": "2026-07-09T12:41:48.895000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "迈威尔科技",
+      "stockCode": "MRVL",
+      "symbol": "MRVL",
+      "weight": 0.1,
+      "closePrice": 231.71,
+      "lastUpdated": "2026-07-09T12:41:50.662000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.44,
+          "rawChangePercent": 0.44,
+          "source": "close",
+          "price": 231.66,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 6.0377,
+          "rawChangePercent": 6.037719563247146,
+          "source": "pre_market",
+          "price": 245.7,
+          "asOf": "2026-07-09T12:41:50.662000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 6.0377,
+          "rawChangePercent": 6.037719563247146,
+          "source": "pre_market",
+          "price": 245.7,
+          "asOf": "2026-07-09T12:41:50.662000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "纳芯微",
+      "stockCode": "688052",
+      "symbol": "688052.SH",
+      "weight": 0.1,
+      "closePrice": 256.3,
+      "lastUpdated": "2026-07-09T08:11:56Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.9382,
+          "rawChangePercent": -0.9382,
+          "source": "close",
+          "price": 249.19,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.85,
+          "rawChangePercent": 2.85,
+          "source": "close",
+          "price": 256.3,
+          "asOf": "2026-07-09T08:11:56Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.85,
+          "rawChangePercent": 2.85,
+          "source": "close",
+          "price": 256.3,
+          "asOf": "2026-07-09T08:11:56Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "雅化集团",
+      "stockCode": "002497",
+      "symbol": "002497.SZ",
+      "weight": 0.1,
+      "closePrice": 20.2,
+      "lastUpdated": "2026-07-09T07:34:57Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -9.9797,
+          "rawChangePercent": -9.9797,
+          "source": "close",
+          "price": 22.19,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -8.97,
+          "rawChangePercent": -8.97,
+          "source": "close",
+          "price": 20.2,
+          "asOf": "2026-07-09T07:34:57Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -8.97,
+          "rawChangePercent": -8.97,
+          "source": "close",
+          "price": 20.2,
+          "asOf": "2026-07-09T07:34:57Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "贵州茅台",
+      "stockCode": "600519",
+      "symbol": "600519.SH",
+      "weight": 0.1,
+      "closePrice": 1182.19,
+      "lastUpdated": "2026-07-09T08:11:45Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.8832,
+          "rawChangePercent": 0.8832,
+          "source": "close",
+          "price": 1199.3,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.43,
+          "rawChangePercent": -1.43,
+          "source": "close",
+          "price": 1182.19,
+          "asOf": "2026-07-09T08:11:45Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.43,
+          "rawChangePercent": -1.43,
+          "source": "close",
+          "price": 1182.19,
+          "asOf": "2026-07-09T08:11:45Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "多氟多",
+      "stockCode": "002407",
+      "symbol": "002407.SZ",
+      "weight": 0.09,
+      "closePrice": 43.65,
+      "lastUpdated": "2026-07-09T07:34:51Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -7.1224,
+          "rawChangePercent": -7.1224,
+          "source": "close",
+          "price": 42.12,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.63,
+          "rawChangePercent": 3.63,
+          "source": "close",
+          "price": 43.65,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.63,
+          "rawChangePercent": 3.63,
+          "source": "close",
+          "price": 43.65,
+          "asOf": "2026-07-09T07:34:51Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "东京证",
+      "stockCode": "04062",
+      "symbol": "04062.HK",
+      "weight": 0.09,
+      "closePrice": null,
+      "lastUpdated": null,
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": null,
+          "rawChangePercent": null,
+          "source": "unavailable",
+          "asOf": null,
+          "status": "unavailable",
+          "unavailableText": "未纳入"
+        },
+        "today": {
+          "changePercent": null,
+          "rawChangePercent": null,
+          "source": "unavailable",
+          "asOf": null,
+          "status": "unavailable",
+          "unavailableText": "未纳入"
+        },
+        "realtime": {
+          "changePercent": null,
+          "rawChangePercent": null,
+          "source": "unavailable",
+          "asOf": null,
+          "status": "unavailable",
+          "unavailableText": "未纳入"
+        }
+      }
+    },
+    {
+      "stockName": "AMD",
+      "stockCode": "AMD",
+      "symbol": "AMD",
+      "weight": 0.09,
+      "closePrice": 517.405,
+      "lastUpdated": "2026-07-09T12:41:52.501000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.25,
+          "rawChangePercent": 0.25,
+          "source": "close",
+          "price": 517.51,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.3256,
+          "rawChangePercent": 4.325624993960231,
+          "source": "pre_market",
+          "price": 539.786,
+          "asOf": "2026-07-09T12:41:52.501000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.3256,
+          "rawChangePercent": 4.325624993960231,
+          "source": "pre_market",
+          "price": 539.786,
+          "asOf": "2026-07-09T12:41:52.501000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "乐鑫科技",
+      "stockCode": "688018",
+      "symbol": "688018.SH",
+      "weight": 0.09,
+      "closePrice": 121.3,
+      "lastUpdated": "2026-07-09T08:11:33Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.9914,
+          "rawChangePercent": 1.9914,
+          "source": "close",
+          "price": 118.31,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.53,
+          "rawChangePercent": 2.53,
+          "source": "close",
+          "price": 121.3,
+          "asOf": "2026-07-09T08:11:33Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.53,
+          "rawChangePercent": 2.53,
+          "source": "close",
+          "price": 121.3,
+          "asOf": "2026-07-09T08:11:33Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "亚马逊",
+      "stockCode": "AMZN",
+      "symbol": "AMZN",
+      "weight": 0.08,
+      "closePrice": 243.62,
+      "lastUpdated": "2026-07-09T12:41:44.566000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.96,
+          "rawChangePercent": -0.96,
+          "source": "close",
+          "price": 243.55,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.3176,
+          "rawChangePercent": -1.3176258106887828,
+          "source": "pre_market",
+          "price": 240.41,
+          "asOf": "2026-07-09T12:41:44.566000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.3176,
+          "rawChangePercent": -1.3176258106887828,
+          "source": "pre_market",
+          "price": 240.41,
+          "asOf": "2026-07-09T12:41:44.566000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "英特尔",
+      "stockCode": "INTC",
+      "symbol": "INTC",
+      "weight": 0.08,
+      "closePrice": 110.24,
+      "lastUpdated": "2026-07-09T12:41:52.772000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.1359,
+          "rawChangePercent": -0.1358818733581013,
+          "source": "close",
+          "price": 110.24,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.326,
+          "rawChangePercent": 5.326015965166908,
+          "source": "pre_market",
+          "price": 116.1114,
+          "asOf": "2026-07-09T12:41:52.772000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.326,
+          "rawChangePercent": 5.326015965166908,
+          "source": "pre_market",
+          "price": 116.1114,
+          "asOf": "2026-07-09T12:41:52.772000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "美埃科技",
+      "stockCode": "688376",
+      "symbol": "688376.SH",
+      "weight": 0.07,
+      "closePrice": 98.7,
+      "lastUpdated": "2026-07-09T08:11:48Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.1059,
+          "rawChangePercent": -1.1059,
+          "source": "close",
+          "price": 93.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 6.13,
+          "rawChangePercent": 6.13,
+          "source": "close",
+          "price": 98.7,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 6.13,
+          "rawChangePercent": 6.13,
+          "source": "close",
+          "price": 98.7,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "麦格米特",
+      "stockCode": "002851",
+      "symbol": "002851.SZ",
+      "weight": 0.07,
+      "closePrice": 159.59,
+      "lastUpdated": "2026-07-09T07:34:45Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.989,
+          "rawChangePercent": -2.989,
+          "source": "close",
+          "price": 145.08,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 159.59,
+          "asOf": "2026-07-09T07:34:45Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 10.0,
+          "rawChangePercent": 10.0,
+          "source": "close",
+          "price": 159.59,
+          "asOf": "2026-07-09T07:34:45Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "维谛技术",
+      "stockCode": "VRT",
+      "symbol": "VRT",
+      "weight": 0.07,
+      "closePrice": 317.81,
+      "lastUpdated": "2026-07-09T12:41:45.773000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 4.0,
+          "rawChangePercent": 4.0,
+          "source": "close",
+          "price": 317.81,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.7286,
+          "rawChangePercent": 3.7286428998458243,
+          "source": "pre_market",
+          "price": 329.66,
+          "asOf": "2026-07-09T12:41:45.773000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.7286,
+          "rawChangePercent": 3.7286428998458243,
+          "source": "pre_market",
+          "price": 329.66,
+          "asOf": "2026-07-09T12:41:45.773000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "中科曙光",
+      "stockCode": "603019",
+      "symbol": "603019.SH",
+      "weight": 0.07,
+      "closePrice": 103.99,
+      "lastUpdated": "2026-07-09T08:12:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 4.9733,
+          "rawChangePercent": 4.9733,
+          "source": "close",
+          "price": 98.15,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 5.95,
+          "rawChangePercent": 5.95,
+          "source": "close",
+          "price": 103.99,
+          "asOf": "2026-07-09T08:12:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 5.95,
+          "rawChangePercent": 5.95,
+          "source": "close",
+          "price": 103.99,
+          "asOf": "2026-07-09T08:12:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "三一重工",
+      "stockCode": "600031",
+      "symbol": "600031.SH",
+      "weight": 0.07,
+      "closePrice": 18.57,
+      "lastUpdated": "2026-07-09T08:11:34Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.035,
+          "rawChangePercent": -3.035,
+          "source": "close",
+          "price": 18.85,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.49,
+          "rawChangePercent": -1.49,
+          "source": "close",
+          "price": 18.57,
+          "asOf": "2026-07-09T08:11:34Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.49,
+          "rawChangePercent": -1.49,
+          "source": "close",
+          "price": 18.57,
+          "asOf": "2026-07-09T08:11:34Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "MongoDB",
+      "stockCode": "MDB",
+      "symbol": "MDB",
+      "weight": 0.07,
+      "closePrice": 359.4,
+      "lastUpdated": "2026-07-09T12:40:56.198000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.53,
+          "rawChangePercent": -0.53,
+          "source": "close",
+          "price": 359.4,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.6377,
+          "rawChangePercent": -2.637729549248735,
+          "source": "pre_market",
+          "price": 349.92,
+          "asOf": "2026-07-09T12:40:56.198000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.6377,
+          "rawChangePercent": -2.637729549248735,
+          "source": "pre_market",
+          "price": 349.92,
+          "asOf": "2026-07-09T12:40:56.198000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "比亚迪电子",
+      "stockCode": "00285",
+      "symbol": "00285.HK",
+      "weight": 0.06,
+      "closePrice": 21.56,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 5.2217,
+          "rawChangePercent": 5.2217,
+          "source": "close",
+          "price": 21.36,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.94,
+          "rawChangePercent": 0.94,
+          "source": "close",
+          "price": 21.56,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.94,
+          "rawChangePercent": 0.94,
+          "source": "close",
+          "price": 21.56,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "明阳智能",
+      "stockCode": "601615",
+      "symbol": "601615.SH",
+      "weight": 0.06,
+      "closePrice": 10.6,
+      "lastUpdated": "2026-07-09T08:11:50Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.3245,
+          "rawChangePercent": -1.3245,
+          "source": "close",
+          "price": 10.43,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.63,
+          "rawChangePercent": 1.63,
+          "source": "close",
+          "price": 10.6,
+          "asOf": "2026-07-09T08:11:50Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.63,
+          "rawChangePercent": 1.63,
+          "source": "close",
+          "price": 10.6,
+          "asOf": "2026-07-09T08:11:50Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "帕兰提尔",
+      "stockCode": "PLTR",
+      "symbol": "PLTR",
+      "weight": 0.06,
+      "closePrice": 132.22,
+      "lastUpdated": "2026-07-09T12:41:52.567000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.6,
+          "rawChangePercent": -1.6,
+          "source": "close",
+          "price": 132.22,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.7,
+          "rawChangePercent": -2.700045378913929,
+          "source": "pre_market",
+          "price": 128.65,
+          "asOf": "2026-07-09T12:41:52.567000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.7,
+          "rawChangePercent": -2.700045378913929,
+          "source": "pre_market",
+          "price": 128.65,
+          "asOf": "2026-07-09T12:41:52.567000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "摩尔线程",
+      "stockCode": "688795",
+      "symbol": "688795.SH",
+      "weight": 0.06,
+      "closePrice": 759.0,
+      "lastUpdated": "2026-07-09T08:12:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.4222,
+          "rawChangePercent": 0.4222,
+          "source": "close",
+          "price": 666.0,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 13.96,
+          "rawChangePercent": 13.96,
+          "source": "close",
+          "price": 759.0,
+          "asOf": "2026-07-09T08:12:00Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 13.96,
+          "rawChangePercent": 13.96,
+          "source": "close",
+          "price": 759.0,
+          "asOf": "2026-07-09T08:12:00Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "腾景科技",
+      "stockCode": "688195",
+      "symbol": "688195.SH",
+      "weight": 0.05,
+      "closePrice": 162.7,
+      "lastUpdated": "2026-07-09T08:11:45Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.7662,
+          "rawChangePercent": 0.7662,
+          "source": "close",
+          "price": 155.18,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.85,
+          "rawChangePercent": 4.85,
+          "source": "close",
+          "price": 162.7,
+          "asOf": "2026-07-09T08:11:45Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.85,
+          "rawChangePercent": 4.85,
+          "source": "close",
+          "price": 162.7,
+          "asOf": "2026-07-09T08:11:45Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "华丰科技",
+      "stockCode": "688629",
+      "symbol": "688629.SH",
+      "weight": 0.05,
+      "closePrice": 209.68,
+      "lastUpdated": "2026-07-09T08:11:48Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.2999,
+          "rawChangePercent": 3.2999,
+          "source": "close",
+          "price": 205.98,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 1.8,
+          "rawChangePercent": 1.8,
+          "source": "close",
+          "price": 209.68,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 1.8,
+          "rawChangePercent": 1.8,
+          "source": "close",
+          "price": 209.68,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Circle互联网集团",
+      "stockCode": "CRCL",
+      "symbol": "CRCL",
+      "weight": 0.04,
+      "closePrice": 64.07,
+      "lastUpdated": "2026-07-08T20:00:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.66,
+          "rawChangePercent": -1.66,
+          "source": "close",
+          "price": 64.07,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 0.37,
+          "rawChangePercent": 0.37,
+          "source": "pre_market",
+          "price": 64.31,
+          "asOf": "2026-07-09T12:36:15Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 0.37,
+          "rawChangePercent": 0.37,
+          "source": "pre_market",
+          "price": 64.31,
+          "asOf": "2026-07-09T12:36:15Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "思摩尔国际",
+      "stockCode": "06969",
+      "symbol": "06969.HK",
+      "weight": 0.04,
+      "closePrice": 7.62,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 4.7431,
+          "rawChangePercent": 4.7431,
+          "source": "close",
+          "price": 7.95,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -4.15,
+          "rawChangePercent": -4.15,
+          "source": "close",
+          "price": 7.62,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -4.15,
+          "rawChangePercent": -4.15,
+          "source": "close",
+          "price": 7.62,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "亚德诺",
+      "stockCode": "ADI",
+      "symbol": "ADI",
+      "weight": 0.04,
+      "closePrice": 385.4,
+      "lastUpdated": "2026-07-09T12:38:45.052000Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.68,
+          "rawChangePercent": 1.68,
+          "source": "close",
+          "price": 385.4,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 3.7857,
+          "rawChangePercent": 3.785677218474315,
+          "source": "pre_market",
+          "price": 399.99,
+          "asOf": "2026-07-09T12:38:45.052000Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 3.7857,
+          "rawChangePercent": 3.785677218474315,
+          "source": "pre_market",
+          "price": 399.99,
+          "asOf": "2026-07-09T12:38:45.052000Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "上海壁仞",
+      "stockCode": "06082",
+      "symbol": "06082.HK",
+      "weight": 0.04,
+      "closePrice": 48.74,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 1.8495,
+          "rawChangePercent": 1.8495,
+          "source": "close",
+          "price": 47.36,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.91,
+          "rawChangePercent": 2.91,
+          "source": "close",
+          "price": 48.74,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.91,
+          "rawChangePercent": 2.91,
+          "source": "close",
+          "price": 48.74,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "维立志博-B",
+      "stockCode": "09887",
+      "symbol": "09887.HK",
+      "weight": 0.03,
+      "closePrice": 48.42,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.3607,
+          "rawChangePercent": -0.3607,
+          "source": "close",
+          "price": 49.72,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.61,
+          "rawChangePercent": -2.61,
+          "source": "close",
+          "price": 48.42,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.61,
+          "rawChangePercent": -2.61,
+          "source": "close",
+          "price": 48.42,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "沪电股份",
+      "stockCode": "002463",
+      "symbol": "002463.SZ",
+      "weight": 0.03,
+      "closePrice": 137.3,
+      "lastUpdated": "2026-07-09T07:34:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.1718,
+          "rawChangePercent": -1.1718,
+          "source": "close",
+          "price": 128.2,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 7.1,
+          "rawChangePercent": 7.1,
+          "source": "close",
+          "price": 137.3,
+          "asOf": "2026-07-09T07:34:00Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 7.1,
+          "rawChangePercent": 7.1,
+          "source": "close",
+          "price": 137.3,
+          "asOf": "2026-07-09T07:34:00Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "长城汽车",
+      "stockCode": "601633",
+      "symbol": "601633.SH",
+      "weight": 0.02,
+      "closePrice": 15.06,
+      "lastUpdated": "2026-07-09T08:11:48Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -1.354,
+          "rawChangePercent": -1.354,
+          "source": "close",
+          "price": 15.3,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -1.57,
+          "rawChangePercent": -1.57,
+          "source": "close",
+          "price": 15.06,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -1.57,
+          "rawChangePercent": -1.57,
+          "source": "close",
+          "price": 15.06,
+          "asOf": "2026-07-09T08:11:48Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "沐曦股份",
+      "stockCode": "688802",
+      "symbol": "688802.SH",
+      "weight": 0.02,
+      "closePrice": 981.88,
+      "lastUpdated": "2026-07-09T08:11:50Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 0.7302,
+          "rawChangePercent": 0.7302,
+          "source": "close",
+          "price": 840.08,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 16.88,
+          "rawChangePercent": 16.88,
+          "source": "close",
+          "price": 981.88,
+          "asOf": "2026-07-09T08:11:50Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 16.88,
+          "rawChangePercent": 16.88,
+          "source": "close",
+          "price": 981.88,
+          "asOf": "2026-07-09T08:11:50Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "奥普光电",
+      "stockCode": "002338",
+      "symbol": "002338.SZ",
+      "weight": 0.02,
+      "closePrice": 53.13,
+      "lastUpdated": "2026-07-09T07:34:15Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -3.983,
+          "rawChangePercent": -3.983,
+          "source": "close",
+          "price": 51.83,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 2.51,
+          "rawChangePercent": 2.51,
+          "source": "close",
+          "price": 53.13,
+          "asOf": "2026-07-09T07:34:15Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 2.51,
+          "rawChangePercent": 2.51,
+          "source": "close",
+          "price": 53.13,
+          "asOf": "2026-07-09T07:34:15Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "Take-Two互动软件",
+      "stockCode": "TTWO",
+      "symbol": "TTWO",
+      "weight": 0.02,
+      "closePrice": 251.38,
+      "lastUpdated": "2026-07-08T20:00:00Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.49,
+          "rawChangePercent": -2.49,
+          "source": "close",
+          "price": 251.38,
+          "asOf": "2026-07-08T20:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -0.15,
+          "rawChangePercent": -0.15,
+          "source": "pre_market",
+          "price": 251.0,
+          "asOf": "2026-07-09T12:29:48Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -0.15,
+          "rawChangePercent": -0.15,
+          "source": "pre_market",
+          "price": 251.0,
+          "asOf": "2026-07-09T12:29:48Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "药明康德",
+      "stockCode": "603259",
+      "symbol": "603259.SH",
+      "weight": 0.01,
+      "closePrice": 121.07,
+      "lastUpdated": "2026-07-09T08:11:52Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -2.4514,
+          "rawChangePercent": -2.4514,
+          "source": "close",
+          "price": 115.4,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 4.91,
+          "rawChangePercent": 4.91,
+          "source": "close",
+          "price": 121.07,
+          "asOf": "2026-07-09T08:11:52Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 4.91,
+          "rawChangePercent": 4.91,
+          "source": "close",
+          "price": 121.07,
+          "asOf": "2026-07-09T08:11:52Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "西安奕材",
+      "stockCode": "688783",
+      "symbol": "688783.SH",
+      "weight": 0.01,
+      "closePrice": 53.53,
+      "lastUpdated": "2026-07-09T08:11:51Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -7.3413,
+          "rawChangePercent": -7.3413,
+          "source": "close",
+          "price": 49.35,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 8.47,
+          "rawChangePercent": 8.47,
+          "source": "close",
+          "price": 53.53,
+          "asOf": "2026-07-09T08:11:51Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 8.47,
+          "rawChangePercent": 8.47,
+          "source": "close",
+          "price": 53.53,
+          "asOf": "2026-07-09T08:11:51Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "强一股份",
+      "stockCode": "688809",
+      "symbol": "688809.SH",
+      "weight": 0.01,
+      "closePrice": 594.8,
+      "lastUpdated": "2026-07-09T08:11:41Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": -0.3035,
+          "rawChangePercent": -0.3035,
+          "source": "close",
+          "price": 542.09,
+          "asOf": "2026-07-08T07:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": 9.72,
+          "rawChangePercent": 9.72,
+          "source": "close",
+          "price": 594.8,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": 9.72,
+          "rawChangePercent": 9.72,
+          "source": "close",
+          "price": 594.8,
+          "asOf": "2026-07-09T08:11:41Z",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "stockName": "美团-W",
+      "stockCode": "03690",
+      "symbol": "03690.HK",
+      "weight": 0.01,
+      "closePrice": 78.5,
+      "lastUpdated": "2026-07-09T08:08:01Z",
+      "valuationQuotes": {
+        "previousTradingDay": {
+          "changePercent": 3.2546,
+          "rawChangePercent": 3.2546,
+          "source": "close",
+          "price": 80.9,
+          "asOf": "2026-07-08T08:00:00Z",
+          "status": "ok"
+        },
+        "today": {
+          "changePercent": -2.97,
+          "rawChangePercent": -2.97,
+          "source": "close",
+          "price": 78.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        },
+        "realtime": {
+          "changePercent": -2.97,
+          "rawChangePercent": -2.97,
+          "source": "close",
+          "price": 78.5,
+          "asOf": "2026-07-09T08:08:01Z",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "previousTradingDayEstimate": {
+    "date": "2026-07-08",
+    "changePercent": -0.22,
+    "source": "official_nav",
+    "asOf": "2026-07-09T12:41:37.091000Z",
+    "nav": 4.3511
+  },
+  "todayEstimate": {
+    "date": "2026-07-09",
+    "changePercent": 3.6974,
+    "source": "holding_today",
+    "asOf": "2026-07-09T12:41:52.892000Z",
+    "nav": null,
+    "coverageWeight": 83.16,
+    "calculatedAt": "2026-07-09T12:41:54Z"
+  },
+  "realtimeEstimate": {
+    "date": "2026-07-09",
+    "changePercent": 3.6974,
+    "source": "holding_realtime",
+    "asOf": "2026-07-09T12:41:52.892000Z",
+    "nav": null,
+    "coverageWeight": 83.16,
+    "calculatedAt": "2026-07-09T12:41:54Z"
+  }
+}

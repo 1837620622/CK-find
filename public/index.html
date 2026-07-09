@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>FundX · 全球基金实时估值</title>
+    <meta
+      name="description"
+      content="FundX 全球基金实时估值：多源融合、中国/海外/热门全覆盖，盘前盘中盘后，限购清晰。"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23fff'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='32' font-family='system-ui' font-weight='900'%3EX%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="nav" aria-label="主导航">
+        <a class="nav-brand" href="/" aria-label="FundX 首页">
+          <div class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+          </div>
+          <span class="brand-text">FundX</span>
+        </a>
+        <nav class="nav-links">
+          <button class="nav-item active" data-cat="all" type="button">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span>
+            <span class="lbl">全部</span>
+          </button>
+          <button class="nav-item" data-cat="overseas" type="button">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></span>
+            <span class="lbl">海外</span>
+          </button>
+          <button class="nav-item" data-cat="hot" type="button">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg></span>
+            <span class="lbl">热门</span>
+          </button>
+          <button class="nav-item" data-cat="cn" type="button">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/></svg></span>
+            <span class="lbl">中国</span>
+          </button>
+        </nav>
+        <button class="btn-primary nav-cta" id="btnRefresh" type="button">
+          <span class="cta-label">刷新估值</span>
+        </button>
+        <div class="nav-foot">
+          <div class="session-mini" id="sessionPill">
+            <span class="live-dot"></span>
+            <span class="session-text">会话加载中…</span>
+          </div>
+          <p class="muted tiny">多源最佳估值 · Cloudflare</p>
+        </div>
+      </aside>
+
+      <main class="timeline">
+        <header class="tl-header">
+          <div class="tl-title-wrap">
+            <h1 id="pageTitle">全部基金</h1>
+            <p class="tl-sub" id="pageSub">全球实时估值信息流</p>
+          </div>
+          <div class="mode-row" role="tablist" aria-label="估值口径">
+            <button class="chip active" data-mode="realtime" type="button">实时</button>
+            <button class="chip" data-mode="today" type="button">当日</button>
+            <button class="chip" data-mode="close" type="button">收盘</button>
+          </div>
+        </header>
+
+        <div class="compose">
+          <div class="avatar grad">F</div>
+          <div class="compose-field">
+            <input id="search" type="search" placeholder="搜索基金代码或名称…" autocomplete="off" />
+            <div class="compose-actions">
+              <button id="btnAboutTop" class="btn-ghost" type="button">关于</button>
+              <button id="btnLimits" class="btn-ghost" type="button">限购</button>
+              <button id="btnRefreshTop" class="btn-ghost accent" type="button">刷新</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="indices-rail" id="indices" aria-label="市场指数"></section>
+
+        <div class="stats-bar" id="statsBar">
+          <div class="stat-pill"><span class="k">当前</span><span class="v" id="statCurrent">—</span></div>
+          <div class="stat-pill"><span class="k">库内</span><span class="v" id="statAll">—</span></div>
+          <div class="stat-pill"><span class="k">海外</span><span class="v" id="statOverseas">—</span></div>
+          <div class="stat-pill"><span class="k">热门</span><span class="v" id="statHot">—</span></div>
+          <div class="stat-pill"><span class="k">已估值</span><span class="v" id="statValued">—</span></div>
+          <div class="stat-pill grow"><span class="k">更新</span><span class="v" id="statUpdate">—</span></div>
+        </div>
+
+        <div id="fundList" class="feed" aria-live="polite"></div>
+
+        <div class="pager">
+          <button id="btnPrev" class="btn-outline" type="button">上一页</button>
+          <span id="pageInfo" class="page-info">1 / 1</span>
+          <button id="btnNext" class="btn-outline" type="button">下一页</button>
+        </div>
+      </main>
+
+      <aside class="rail">
+        <div class="card glass">
+          <div class="card-hd">
+            <h3>估值引擎</h3>
+            <span class="pill-soft">Best</span>
+          </div>
+          <ul class="engine-list">
+            <li><span class="dot blue"></span>列表：天天基金 fundgz</li>
+            <li><span class="dot green"></span>详情：持仓加权 Σ(w×Δ)/100</li>
+            <li><span class="dot gold"></span>融合：fundgz + 指数补全</li>
+            <li><span class="dot purple"></span>参考：基估宝多源 + 蓝猫</li>
+          </ul>
+        </div>
+        <div class="card glass">
+          <div class="card-hd">
+            <h3>波动 Top</h3>
+            <span class="pill-soft live">Live</span>
+          </div>
+          <ul class="trend-list" id="trendList">
+            <li class="skeleton-line"></li>
+            <li class="skeleton-line"></li>
+            <li class="skeleton-line"></li>
+          </ul>
+        </div>
+        <button class="card glass about-entry" id="btnAbout" type="button">
+          <div class="card-hd">
+            <h3>关于 & 声明</h3>
+            <span class="pill-soft">Info</span>
+          </div>
+          <p class="muted tiny about-entry-desc">投资风险声明 · 开发者 · 项目地址</p>
+        </button>
+      </aside>
+    </div>
+
+    <!-- 关于 / 投资声明弹窗 -->
+    <div class="modal-mask" id="aboutMask" hidden></div>
+    <div class="modal" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle" hidden>
+      <div class="modal-hd">
+        <h2 id="aboutTitle">关于 FundX</h2>
+        <button id="aboutClose" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-bd">
+        <section class="modal-sec">
+          <h3>投资风险声明</h3>
+          <p>
+            本站提供的基金估值、涨跌幅、限购与持仓等数据<strong>仅供学习、技术演示与个人研究参考</strong>，
+            <strong>不构成任何投资建议、要约或承诺</strong>。
+          </p>
+          <p>
+            证券市场有风险，投资需谨慎。基金过往业绩不预示未来表现；估值数据可能存在延迟、误差或源站变更。
+            <strong>据此做出的任何投资决策及盈亏，均与本站、开发者无关</strong>，风险由使用者自行承担。
+          </p>
+          <p class="muted">数据来源包括但不限于东方财富、天天基金等公开接口，不保证完整、准确与实时性。</p>
+        </section>
+        <section class="modal-sec">
+          <h3>开发者</h3>
+          <ul class="about-list">
+            <li><span class="k">昵称</span><span class="v">传康Kk / 万能程序员</span></li>
+            <li><span class="k">微信</span><span class="v">1837620622</span></li>
+            <li><span class="k">邮箱</span><span class="v">chuankangkk1@gmail.com</span></li>
+            <li><span class="k">咸鱼 / B站</span><span class="v">万能程序员</span></li>
+          </ul>
+        </section>
+        <section class="modal-sec">
+          <h3>项目地址</h3>
+          <ul class="about-list">
+            <li>
+              <span class="k">线上</span>
+              <span class="v"><a href="https://fund.chuankangkk.top/" target="_blank" rel="noopener">fund.chuankangkk.top</a></span>
+            </li>
+            <li>
+              <span class="k">Workers</span>
+              <span class="v"><a href="https://global-fund-valuation.2040168455.workers.dev/" target="_blank" rel="noopener">global-fund-valuation.workers.dev</a></span>
+            </li>
+            <li>
+              <span class="k">GitHub</span>
+              <span class="v"><a href="https://github.com/1837620622/global-fund-valuation" target="_blank" rel="noopener">1837620622/global-fund-valuation</a></span>
+            </li>
+          </ul>
+        </section>
+        <section class="modal-sec">
+          <h3>技术说明</h3>
+          <p class="muted">
+            Cloudflare Workers + KV + Assets。列表估值优先天天基金 fundgz；详情页持仓加权
+            Σ(权重×涨跌)/100，并与 fundgz、指数代理多源融合。参考开源基估宝多源思路与公开持仓加权公式。
+          </p>
+        </section>
+      </div>
+      <div class="modal-ft">
+        <button type="button" class="btn-primary" id="aboutOk">我已知晓</button>
+      </div>
+    </div>
+
+    <div class="drawer-mask" id="drawerMask" hidden></div>
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer-hd">
+        <div class="drawer-title-row">
+          <div class="avatar lg grad" id="dAvatar">F</div>
+          <div>
+            <h2 id="dTitle">—</h2>
+            <p id="dSub" class="muted">—</p>
+          </div>
+        </div>
+        <button id="dClose" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="dBody" class="drawer-bd"></div>
+    </aside>
+
+    <div class="drawer-mask" id="limitsMask" hidden></div>
+    <aside class="drawer" id="limitsDrawer" aria-hidden="true">
+      <div class="drawer-hd">
+        <div>
+          <h2>限购一览</h2>
+          <p class="muted" id="limitsSummary">单日限额</p>
+        </div>
+        <button id="limitsClose" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="limitsBody" class="drawer-bd"></div>
+    </aside>
+
+    <div class="toast" id="toast" hidden></div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

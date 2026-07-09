@@ -1,0 +1,23 @@
+name = "global-fund-valuation"
+main = "src/index.js"
+compatibility_date = "2026-03-01"
+workers_dev = true
+
+# 绑定自定义域 fund.chuankangkk.top
+routes = [
+  { pattern = "fund.chuankangkk.top/*", zone_name = "chuankangkk.top" }
+]
+
+# 静态前端
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "688ecd38e29942f1b5d6b92e798e15d8"
+preview_id = "18dfeefcee6142bc858677658908cf96"
+
+[observability]
+enabled = true
