@@ -43,7 +43,7 @@ export default {
         if (url.pathname === '/' || url.pathname === '/index.html') return htmlFallback()
       }
 
-      if (url.pathname === '/api/health') return json({ ok: true, service: 'global-fund-valuation', time: new Date().toISOString() })
+      if (url.pathname === '/api/health') return json({ ok: true, service: 'ck-find', name: 'CK-find', time: new Date().toISOString() })
       if (url.pathname === '/api/session') return json(getSessionMeta())
       if (url.pathname === '/api/indices') return handleIndices(env, ctx)
       if (url.pathname === '/api/funds') return handleFunds(env, url, ctx)
@@ -645,7 +645,7 @@ function json(data, status = 200) {
   })
 }
 function htmlFallback() {
-  return new Response('<!doctype html><meta charset=utf-8><title>全球基金估值</title><p>API ready</p>', {
+  return new Response('<!doctype html><meta charset=utf-8><title>CK-find 基金估值</title><p>API ready</p>', {
     headers: { 'Content-Type': 'text/html; charset=utf-8' },
   })
 }

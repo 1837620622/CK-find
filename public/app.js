@@ -1,4 +1,4 @@
-// FundX — X 信息流 + 股市终端
+// CK-find — 信息流 + 股市终端
 const state = {
   cat: 'all',
   mode: 'realtime',

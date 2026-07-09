@@ -1,8 +1,8 @@
 {
-  "name": "global-fund-valuation",
+  "name": "ck-find",
   "version": "2.0.0",
   "private": true,
-  "description": "全球基金实时估值：中国/海外/热门，盘前盘中盘后，限购，Cloudflare Workers",
+  "description": "CK-find 全球基金实时估值：中国/海外/热门，盘前盘中盘后，限购，Cloudflare Workers",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
