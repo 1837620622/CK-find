@@ -39,13 +39,16 @@ async function init() {
   bind()
   showSkeleton()
   await Promise.all([loadSession(), loadIndices(), loadFunds()])
+  // 免费档：90s 一轮；每 2 轮才写一次 KV 分片
+  let tick = 0
   setInterval(() => {
+    tick += 1
     loadIndices()
     loadFunds({ silent: true })
     loadSession()
-    fetch('/api/refresh').catch(() => {})
-  }, 40_000)
-  ;[1500, 7000, 14000].forEach((ms) => setTimeout(() => fetch('/api/refresh').catch(() => {}), ms))
+    if (tick % 2 === 0) fetch('/api/refresh').catch(() => {})
+  }, 90_000)
+  ;[2000, 12000].forEach((ms) => setTimeout(() => fetch('/api/refresh').catch(() => {}), ms))
 }
 
 function bind() {
@@ -112,13 +115,29 @@ function bind() {
   $('limitsMask').addEventListener('click', closeLimits)
   $('limitsClose').addEventListener('click', closeLimits)
   $('btnLimits').addEventListener('click', openLimits)
-  $('btnAbout')?.addEventListener('click', openAbout)
-  $('btnAboutTop')?.addEventListener('click', openAbout)
+  $('btnAbout')?.addEventListener('click', (e) => {
+    e.preventDefault()
+    e.stopPropagation()
+    openAbout()
+  })
+  $('btnAboutTop')?.addEventListener('click', (e) => {
+    e.preventDefault()
+    e.stopPropagation()
+    openAbout()
+  })
   $('aboutMask')?.addEventListener('click', closeAbout)
   $('aboutClose')?.addEventListener('click', closeAbout)
   $('aboutOk')?.addEventListener('click', closeAbout)
-  // 移动端底部导航旁：长按标题也可打开关于
-  $('pageTitle')?.addEventListener('dblclick', openAbout)
+  // 弹窗内点击不冒泡到 mask
+  $('aboutModal')?.addEventListener('click', (e) => e.stopPropagation())
+  // Esc 关闭
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeAbout()
+      closeDrawer()
+      closeLimits()
+    }
+  })
 }
 
 function scrollTop() {
@@ -144,6 +163,7 @@ async function loadIndices() {
   try {
     const data = await api('/api/indices')
     const list = data.indices || []
+    state.indices = list
     if (!list.length) {
       $('indices').innerHTML = indexSkeleton()
       return
@@ -151,16 +171,38 @@ async function loadIndices() {
     $('indices').innerHTML = list
       .map((i) => {
         const cls = pctClass(i.changePercent)
-        return `<div class="idx" title="${esc(i.label)}">
-          <div class="name">${esc(i.label)}</div>
+        const mkt = i.market || 'cn'
+        return `<div class="idx ${cls}" title="${esc(i.label)}">
+          <div class="idx-top">
+            <div class="name">${esc(i.label)}</div>
+            <span class="mkt ${esc(mkt)}">${esc(String(mkt).toUpperCase())}</span>
+          </div>
           <div class="price">${fmtNum(i.price, 2)}</div>
           <div class="chg ${cls}">${fmtPct(i.changePercent)}</div>
         </div>`
       })
       .join('')
+    renderTicker(list)
   } catch {
     $('indices').innerHTML = indexSkeleton()
   }
+}
+
+function renderTicker(list) {
+  const track = $('tickerTrack')
+  if (!track || !list?.length) return
+  const items = list
+    .map((i) => {
+      const cls = pctClass(i.changePercent)
+      return `<span class="ticker-item">
+        <span class="t-name">${esc(i.label)}</span>
+        <span class="t-px">${fmtNum(i.price, 2)}</span>
+        <span class="${cls}">${fmtPct(i.changePercent)}</span>
+      </span>`
+    })
+    .join('')
+  // 复制两份保证无缝滚动
+  track.innerHTML = items + items
 }
 
 function indexSkeleton() {
@@ -194,6 +236,14 @@ async function loadFunds({ refresh = false, silent = false } = {}) {
     state.total = data.total || 0
     state.totalPages = data.totalPages || 1
     state.stats = data.stats || {}
+    const banner = $('buildBanner')
+    if (banner) {
+      const show = !!(data.building || data.note?.includes('后台'))
+      banner.hidden = !show
+      if (show && $('buildText')) {
+        $('buildText').textContent = data.note || '后台同步榜单与估值中…'
+      }
+    }
     renderFunds()
     renderMeta(data)
     renderTrends()
@@ -244,8 +294,9 @@ function renderFunds() {
       const av = (f.name || f.code || '?').replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, '').slice(0, 1) || 'F'
       const limit = f.dailyLimitDisplay || f.purchaseStatus
       const delay = Math.min(idx * 0.02, 0.24)
+      const hue = avatarHue(f.code)
       return `<article class="post" data-code="${esc(f.code)}" style="animation-delay:${delay}s">
-        <div class="avatar grad">${esc(av)}</div>
+        <div class="avatar" style="background:linear-gradient(135deg,hsl(${hue},70%,48%),hsl(${(hue + 40) % 360},65%,38%))">${esc(av)}</div>
         <div class="post-body">
           <div class="post-hd">
             <div class="post-id">
@@ -253,14 +304,19 @@ function renderFunds() {
               <div class="post-code">$${esc(f.code)} · ${esc(shortSource(f.source))}</div>
             </div>
             <div class="post-side">
-              <div class="post-pct ${cls}">${fmtPct(cp)}</div>
-              <div class="post-session">${esc(modeLabel())}</div>
+              <div class="post-nav-col">
+                <div class="post-nav-label">净值</div>
+                <div class="post-nav-val">${fmtNum(f.nav)}</div>
+              </div>
+              <div class="post-chg-col">
+                <div class="post-session">${esc(modeLabel())}</div>
+                <div class="post-pct ${cls}">${fmtPct(cp)}</div>
+              </div>
             </div>
           </div>
           <div class="bar-wrap" aria-hidden="true"><div class="bar ${cls}" style="width:${barWidth(cp)}%"></div></div>
           <div class="tags">${(f.tags || []).slice(0, 5).map((t) => `<span class="tag">#${esc(t)}</span>`).join('')}</div>
           <div class="post-meta">
-            <span class="meta-item">净值 <b>${fmtNum(f.nav)}</b></span>
             <span class="meta-item">估 <b>${fmtNum(f.estimateNav)}</b></span>
             ${f.yearChange != null ? `<span class="meta-item">近1年 <b class="${pctClass(f.yearChange)}">${fmtPct(f.yearChange)}</b></span>` : ''}
             ${limit ? `<span class="badge ${limitBadgeClass(f)}">${esc(String(limit))}</span>` : ''}
@@ -458,13 +514,27 @@ function openAbout() {
   if (!mask || !modal) return
   mask.hidden = false
   modal.hidden = false
+  mask.setAttribute('aria-hidden', 'false')
+  modal.setAttribute('aria-hidden', 'false')
   document.body.style.overflow = 'hidden'
+  // 焦点落到关闭按钮，避免焦点锁死
+  queueMicrotask(() => $('aboutClose')?.focus?.())
 }
-function closeAbout() {
+function closeAbout(e) {
+  if (e) {
+    e.preventDefault?.()
+    e.stopPropagation?.()
+  }
   const mask = $('aboutMask')
   const modal = $('aboutModal')
-  if (mask) mask.hidden = true
-  if (modal) modal.hidden = true
+  if (mask) {
+    mask.hidden = true
+    mask.setAttribute('aria-hidden', 'true')
+  }
+  if (modal) {
+    modal.hidden = true
+    modal.setAttribute('aria-hidden', 'true')
+  }
   document.body.style.overflow = ''
 }
 
@@ -478,6 +548,10 @@ function toast(msg) {
     el.hidden = true
   }, 2200)
 }
+
+// 供 HTML onclick 兜底（避免绑定失败时关不掉）
+window.__closeAbout = closeAbout
+window.__openAbout = openAbout
 
 async function api(path) {
   let res
@@ -543,4 +617,11 @@ function esc(s) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
+}
+
+function avatarHue(code) {
+  let h = 0
+  const s = String(code || '0')
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360
+  return h
 }
