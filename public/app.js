@@ -294,9 +294,8 @@ function renderFunds() {
       const av = (f.name || f.code || '?').replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, '').slice(0, 1) || 'F'
       const limit = f.dailyLimitDisplay || f.purchaseStatus
       const delay = Math.min(idx * 0.02, 0.24)
-      const hue = avatarHue(f.code)
       return `<article class="post" data-code="${esc(f.code)}" style="animation-delay:${delay}s">
-        <div class="avatar" style="background:linear-gradient(135deg,hsl(${hue},70%,48%),hsl(${(hue + 40) % 360},65%,38%))">${esc(av)}</div>
+        <div class="avatar mono-av" aria-hidden="true">${fundAvatarSvg(f.code, f.name)}</div>
         <div class="post-body">
           <div class="post-hd">
             <div class="post-id">
@@ -411,7 +410,7 @@ async function openDetail(code) {
     const d = await api(`/api/funds/${code}`)
     $('dTitle').textContent = d.name || code
     $('dSub').textContent = `${d.code} · ${d.fundType || '—'} · ${d.managerCompany || '—'}`
-    $('dAvatar').textContent = (d.name || code).replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, '').slice(0, 1) || 'F'
+    if ($('dAvatar')) $('dAvatar').innerHTML = fundAvatarSvg(d.code, d.name)
     const pe = d.previousTradingDayEstimate || {}
     const te = d.todayEstimate || {}
     const re = d.realtimeEstimate || {}
@@ -624,4 +623,34 @@ function avatarHue(code) {
   const s = String(code || '0')
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360
   return h
+}
+
+/** 精致 monogram 头像：圆角标 + 渐变 + 微型走势 + 首字 */
+function fundAvatarSvg(code, name) {
+  const letter = String(name || code || 'F')
+    .replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, '')
+    .slice(0, 1) || 'F'
+  const hue = avatarHue(code)
+  const h2 = (hue + 38) % 360
+  const id = `g${String(code || 'x').replace(/\W/g, '')}${hue}`
+  // 轻微不同的折线，避免所有头像一模一样
+  const y1 = 40 + (hue % 5)
+  const y2 = 34 - (hue % 4)
+  const y3 = 36 + ((hue * 3) % 5)
+  const y4 = 24 - (hue % 6)
+  const y5 = 18 + (hue % 3)
+  return `<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img">
+    <defs>
+      <linearGradient id="${id}" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+        <stop stop-color="hsl(${hue},72%,46%)"/>
+        <stop offset="1" stop-color="hsl(${h2},68%,36%)"/>
+      </linearGradient>
+    </defs>
+    <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#${id})"/>
+    <path d="M12 ${y1} L22 ${y2} L30 ${y3} L40 ${y4} L52 ${y5}" fill="none" stroke="#fff" stroke-opacity="0.28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52" cy="${y5}" r="2.4" fill="#fff" fill-opacity="0.45"/>
+    <text x="32" y="38" text-anchor="middle" font-size="24" font-weight="800"
+      font-family="system-ui,-apple-system,PingFang SC,sans-serif"
+      fill="#fff" fill-opacity="0.96">${esc(letter)}</text>
+  </svg>`
 }
