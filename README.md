@@ -3,7 +3,6 @@
 中国 / 海外 / 热门基金实时估值。Cloudflare Workers 部署。
 
 - 线上：https://fund.chuankangkk.top/
-- 备用：https://global-fund-valuation.2040168455.workers.dev/
 - GitHub：https://github.com/1837620622/CK-find
 
 ## 本地
